@@ -40,7 +40,7 @@ menu:
       pageRef: /#contact
       weight: 7
     - name: Blog ↗
-      url: "https://daxayoni.blog"
+      url: "https://daxayoni.blog/queeringstemed/" 
       weight: 8
     - name: Search
       weight: 9
